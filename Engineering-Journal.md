@@ -1,4 +1,4 @@
-# __________ Engineering Journal Entries ____________
+# __ Engineering Journal Entries __
 
 ###12NOV2016
 * Talked over the system constraints and hammered out what we would like to incorporate.
