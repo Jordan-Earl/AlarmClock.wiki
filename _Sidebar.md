@@ -1,1 +1,1 @@
-# __Engineering Notebook__
+# Engineering Notebook
